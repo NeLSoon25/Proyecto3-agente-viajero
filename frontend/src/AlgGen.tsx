@@ -12,7 +12,7 @@ type EvolveResponse = {
   generations_ran: number;
 };
 
-const API_URL = import.meta.env.VITE_API_URL || "/api/evolve";
+const API_URL = "https://proyecto3-backend.vercel.app/api/evolve";
 const CANVAS_WIDTH = 800;
 const CANVAS_HEIGHT = 500;
 
